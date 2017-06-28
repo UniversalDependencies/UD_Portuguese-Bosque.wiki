@@ -1,5 +1,5 @@
 # Definição
-Relações frouxas, em que não há vínculo explícito:
+Parataxis é usada para "relações frouxas", em que não há vínculo explícito realizado pela conjunção:
 
 O que vem depois de dois pontos ou ponto e vírgula pode ser parataxis. Por exemplo:
 
