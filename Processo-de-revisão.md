@@ -28,10 +28,25 @@ CP22-3
 
 ***
 
-FENÔMENO                OCORRÊNCIAS   AMOSTRA ANALISADA(n.ocorrências)  Qtd ERROS
-<n>                     819             100
-ambiguidadeSprep
+FENÔMENO: \<n\>
 
+OCORRÊNCIAS: 819   
+
+AMOSTRA ANALISADA(n.ocorrências): 100
+
+Quantidade de erros da amostra:
+
+***
+
+FENÔMENO: Ambiguidade SPREP
+
+OCORRÊNCIAS: -- não se aplica. Temos XXX frases com as estruturas em questão   
+
+AMOSTRA ANALISADA(n.ocorrências):
+
+Quantidade de erros da amostra:
+
+***
 
 
 
