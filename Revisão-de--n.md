@@ -11,7 +11,7 @@ Há casos em que "used as noun" foi atribuído de maneira equivocada, como nos e
 > sent_id = CF151-32
 
 
-O caso abaixo contém elipse:
+O caso abaixo contém [Elipse](https://github.com/own-pt/bosque-UD/wiki/Elipse):
 
 > text = Um, o _**convencional**_, é o que o Plano Real contempla e tem como instrumentos essenciais a importação à taxa cambial fixa e baixa e quase sem tarifa aduaneira de mercadorias, tornando impossível pela competição os produtores e comerciantes brasileiros aumentarem seus preços; e a redução da demanda por bens de consumo e de investimento, mediante juros altos e corte do gasto público, impedindo as remarcações de preços pelo excesso de oferta suscitado.
 
