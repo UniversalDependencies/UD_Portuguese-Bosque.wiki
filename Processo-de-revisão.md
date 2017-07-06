@@ -28,7 +28,7 @@ CP22-3
 
 ***
 
-FENÔMENO: \<n\>
+FENÔMENO: [\<n\>](https://github.com/own-pt/bosque-UD/wiki/Revis%C3%A3o-de--n)
 
 OCORRÊNCIAS: 819   
 
