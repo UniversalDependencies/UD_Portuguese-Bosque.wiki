@@ -32,7 +32,7 @@ FENÔMENO: [\<n\>](https://github.com/own-pt/bosque-UD/wiki/Revis%C3%A3o-de--n)
 
 OCORRÊNCIAS: 819   
 
-AMOSTRA ANALISADA(n.ocorrências): 100
+AMOSTRA ANALISADA(n.frases): 100
 
 Quantidade de erros da amostra:
 
