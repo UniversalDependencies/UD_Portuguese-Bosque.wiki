@@ -1,0 +1,16 @@
+1. _Por=cento_ deve ter a posgeral **MWE=NUM**
+
+***
+
+2. Alterar alguns casos de _**obl**_, que deverão ser _**obj**_
+
+Condições para a alteração:
+
+Se o token A
+
+* `é NOUN & é filho de um VERB`
+* `tem como filho um ADP com anotação <PIV na coluna 5`
+
+então token A terá relação **obj** (e não obl)
+
+***
