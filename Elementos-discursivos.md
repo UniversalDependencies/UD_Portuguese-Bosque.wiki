@@ -8,7 +8,7 @@ In a sentence starting with a feedback word such as yes or no and continuing wit
 
 > **_Sim_**, embora a abertura dos portos não esteja sendo feita impunemente.
 
-(corrigir ambas as frase; o **_Sim_** está como root, deve ser _discourse_, apontando para _passar_, que deve ser _root_; e _feita_, que deve ser _root_)
+([Corrigir](https://github.com/own-pt/bosque-UD/wiki/Correções-do-Bosque-após-CONLL/); o **_Sim_** está como root, deve ser _discourse_, apontando para _passar_, que deve ser _root_; e _feita_, que deve ser _root_)
 
 
 ***
