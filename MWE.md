@@ -27,19 +27,21 @@ pé de moleque (admite variação morfológica - plural; mas só admite porque �
 
 (complementar com o que está nas diretivas; para poder comparar abordagens)
 
-Nomes próprios de pessoas, lugares (não há sintaxe nesses casos). No caso das Organizações, podem aparecer casos complicados: "Casa do Saber"é compound? Para evitar esse tipo de dúvida, é mais simples assumir que tudo o que contar como NPROP será flat.
+Nomes próprios de _pessoas_, _lugares_ (não há sintaxe nesses casos). No caso das _Organizações_, podem aparecer casos complicados: "Casa do Saber"é compound? Para evitar esse tipo de dúvida, é mais simples assumir que tudo o que contar como NPROP será flat.
+
+Numerais também serão flat: trinta e sete; doze mil
 
 
 ***
 Proposta: a utilização de fixed, compound e flat será dependente apenas da classe geral da MWE:
 
-preposições, conjunções, advérbios curtos: fixed
+* preposições, conjunções, advérbios curtos: **fixed**
 
-substantivos, verbos, adjetivos: compound
+* substantivos, verbos, adjetivos: **compound**
 
-nomes próprios: flat
+* nomes próprios e numerais: **flat**
 
-numerais (doze mil): fixed?
+
 
 
 
