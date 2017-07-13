@@ -15,7 +15,10 @@ então token A terá relação **obj** (e não obl)
 
 ***
 
-3. Buscar os casos de frases que começam com "Sim, ". O "sim" deverá ser _discourse_, e apontar para root. Exemplo
+3. Buscar os casos de frases que começam com "Sim, ". O "sim" deverá ser [discourse](https://github.com/own-pt/bosque-UD/wiki/Elementos-discursivos/), e apontar para root. 
+
+Exemplo
+
 Pelechian -- Sim, e gosto.
 
 sent_id CF223-1
