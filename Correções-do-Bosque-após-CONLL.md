@@ -14,3 +14,8 @@ Se o token A
 então token A terá relação **obj** (e não obl)
 
 ***
+
+3. Buscar os casos de frases que começam com "Sim, ". O "sim" deverá ser _discourse_, e apontar para root. Exemplo
+Pelechian -- Sim, e gosto.
+
+sent_id CF223-1
