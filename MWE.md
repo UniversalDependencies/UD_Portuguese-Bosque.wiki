@@ -27,7 +27,7 @@ pé de moleque (admite variação morfológica - plural; mas só admite porque �
 
 (complementar com o que está nas diretivas; para poder comparar abordagens)
 
-Nomes próprios de _pessoas_, _lugares_ (não há sintaxe nesses casos). No caso das _Organizações_, podem aparecer casos complicados: "Casa do Saber"é compound? Para evitar esse tipo de dúvida, é mais simples assumir que tudo o que contar como NPROP será flat.
+Nomes próprios de _pessoas_, _lugares_ (não há sintaxe nesses casos). No caso das _Organizações_, podem aparecer casos complicados: "Museu do Amanhã" é compound (porque tem núcleo)? Para evitar esse tipo de dúvida, seria mais simples assumir que tudo o que contar como NPROP será flat. Mas isso implica a existência de casos flat com núcleo, e uma das características de flat é ser headless.
 
 Numerais também serão flat: trinta e sete; doze mil
 
