@@ -27,7 +27,7 @@ pé de moleque (admite variação morfológica - plural; mas só admite porque �
 
 (complementar com o que está nas diretivas; para poder comparar abordagens)
 
-Nomes próprios de _pessoas_, _lugares_ (não há sintaxe nesses casos). No caso das _Organizações_, podem aparecer casos complicados: "Museu do Amanhã" é compound (porque tem núcleo)? Para evitar esse tipo de dúvida, seria mais simples assumir que tudo o que contar como NPROP será flat. Mas isso implica a existência de casos flat com núcleo, e uma das características de flat é ser headless.
+Nomes próprios de _pessoas_, _lugares_ (não há sintaxe nesses casos). No caso das _Organizações_, podem aparecer casos complicados: "Museu do Amanhã" é compound (porque tem núcleo)? E "Clínica da Família"? Para evitar esse tipo de dúvida, seria mais simples assumir que tudo o que contar como NPROP será flat. Mas isso implica a existência de casos flat com núcleo, e uma das características de flat é ser headless.
 
 Numerais também serão flat: trinta e sete; doze mil
 
@@ -40,6 +40,9 @@ Proposta: a utilização de fixed, compound e flat será dependente apenas da cl
 * substantivos, verbos, adjetivos: **compound**
 
 * nomes próprios e numerais: **flat**
+
+
+Em consequência, a existência das relações fixed, flat e compound passa a ser redundante (bastaria uma relação geral mwe), uma vez que poderia ser identificada pela POS da MWE. 
 
 
 
