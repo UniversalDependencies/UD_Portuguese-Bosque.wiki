@@ -25,9 +25,12 @@ pé de moleque (admite variação morfológica - plural; mas só admite porque �
 ***
 ## FLAT
 
-(complementar com o que está nas diretivas; para poder comparar abordagens)
+http://universaldependencies.org/u/dep/flat.html
 
-Nomes próprios de _pessoas_, _lugares_ (não há sintaxe nesses casos). No caso das _Organizações_, podem aparecer casos complicados: "Museu do Amanhã" é compound (porque tem núcleo)? E "Clínica da Família"? Para evitar esse tipo de dúvida, seria mais simples assumir que tudo o que contar como NPROP será flat. Mas isso implica a existência de casos flat com núcleo, e uma das características de flat é ser headless.
+Nomes próprios de _pessoas_, _lugares_ (não há sintaxe nesses casos). No caso das _Organizações_, podem aparecer casos complicados: "Museu do Amanhã" é compound (porque tem núcleo)? E "Clínica da Família"? 
+Segundo as diretivas UD, certos casos de pessoas (ou outros tipos de nomes próprios) deveriam ser anotados de maneira "convencional", com sintaxe transparente (portanto, sem ser mwe).  
+
+Para evitar esse tipo de dúvida, seria mais simples assumir que tudo o que contar como NPROP será flat. Mas isso implica a existência de casos flat com núcleo, e uma das características de flat é ser headless.
 
 Numerais também serão flat: trinta e sete; doze mil
 
