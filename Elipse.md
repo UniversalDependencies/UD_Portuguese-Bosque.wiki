@@ -1,12 +1,19 @@
 Frases que contém elipse. 
 
-Os exemplos de http://universaldependencies.org/u/overview/specific-syntax.html#ellipsis parecem tratar de elipses verbais. 
+http://universaldependencies.org/u/overview/specific-syntax.html#ellipsis
+
+
+### Elipses verbais
 
 1. I like tea and **you coffee**  --> coffee depende (é filho de) de you: relação: orphan
 
 2. Mary wants to buy a book and **Jenny a CD** . --> CD depende (é filho de) de Jenny: relação: orphan
 
 3. They had left the company , **many for good** --> good depende (é filho de) de many: relação: orphan
+
+###Elipses nominais: nesse caso, o elemento visível assume a função que seria do elemento elíptico 
+
+1. She saw three monkeys and he **saw two** --> two depende (é filho de) saw: relação: obj
 
 
 
