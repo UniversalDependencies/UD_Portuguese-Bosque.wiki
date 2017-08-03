@@ -17,3 +17,9 @@ Itens como "trinta e sete", "cento e dezesseis" são anotados todos como NUM e N
 59	mil	mil	**NUM**	<card>|NUM|M|P|@>N	NumType=Card	58	**flat**	_	
 
 60	contos	conto	NOUN	<np-def>|N|M|P|@P<	Gender=Masc|Number=Plur	56	nmod	_	_
+
+====
+
+Numerais serão anotados como adjetivos em "o segundo navio que...", ou seja, a proposta de classificação dos numerais leva em consideração uma noção dinâmica das classes de palavras. 
+
+http://universaldependencies.org/u/pos/NUM.html
