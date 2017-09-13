@@ -25,7 +25,7 @@ Construções existenciais também são tratadas como cópula:
 
 Tem gente na sala
 
-foot (gente)
+root (gente)
 
 cop (tem, gente)
 
