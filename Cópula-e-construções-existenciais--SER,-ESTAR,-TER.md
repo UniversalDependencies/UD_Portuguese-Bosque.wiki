@@ -10,7 +10,7 @@ nsubj (ela, feliz)
 ### ela _está_ no jardim
 root: está
 
-nsbuj (ela, está)
+nsubj (ela, está)
 
 obl (jardim, está)
 
