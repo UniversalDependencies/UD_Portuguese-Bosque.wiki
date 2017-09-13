@@ -21,16 +21,27 @@ Quando indicamos que "ela está no jardim" não é cópula, estamos igualando as
 
 ### Construções existenciais
 
-Construções existenciais também são tratadas como cópula:
+Em português, construções existenciais são tradicionalmente analisadas como sem sujeito, e uma evidência é a ausência de concordância:
 
-Tem gente na sala
+_Tem muitas pessoas aqui._
 
-root (gente)
+_Há muitas pessoas aqui_
 
-cop (tem, gente)
+_Tem pessoas na sala_:
 
-obl (sala, gente)
+> root (tem)
+
+> obj (tem, gente)
+
+> obl (tem, gente)
+
+Essa análise difere do inglês, que considera que em construções existenciais o root é o verbo e o elemento nominal deve ficar como sujeito:
+
+> expl(is,there)
+
+> nsubj(is,food)
 
 
+http://universaldependencies.org/u/overview/simple-syntax.html#nonverbal-clauses
 
  
