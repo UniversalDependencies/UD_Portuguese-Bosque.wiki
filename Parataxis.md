@@ -16,6 +16,10 @@ OU seja, orações reduzidas serão sempre parataxis? [Pela documentação do UD
 
 > … without any explicit coordination, subordination, or argument relation with the head word. 
 
+Como lidar com 
+`Os « contratos de gaveta » , _vistos pela CPI como mais um indício de que as empreiteiras atuavam em cartel_, são compromissos sigilosos entre as empresas .
+
+deve ser acl? http://universaldependencies.org/u/dep/acl.html
 
 Mas, por que usar essa regra frouxa para apenas CERTOS casos de reported speech? Porque, por mais que não haja o vínculo explícito da conjunção, sabemos a natureza da relação, diferentetemete do caso anterior em que a ausência do conectivo nos impede de uma classificação precisa. Além disso, a presença de mixed reported speech, com ambas as estruturas, tbém torna a escolha UD (de tratar de forma diferenciada reported speech) arbitrária e pouco sistemática. (No fundo, parece que a escolha por reported speech parataxis é pela pratcidiade, pois formalmente há o elemento vírgula)
 
