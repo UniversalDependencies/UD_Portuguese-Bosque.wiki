@@ -21,6 +21,11 @@ Como lidar com
 
 deve ser acl? http://universaldependencies.org/u/dep/acl.html
 
+Reported speech
+
+Pelas diretivas UD, a estrutura de discurso relatado direto, com dois pontos, é a mesma frase. Atebnção porque no Bosque isso conta como 2 frases, e a relação entre LEFT e SAID é parataxis
+John said: “ The guy left early in the morning . ”
+
 Mas, por que usar essa regra frouxa para apenas CERTOS casos de reported speech? Porque, por mais que não haja o vínculo explícito da conjunção, sabemos a natureza da relação, diferentetemete do caso anterior em que a ausência do conectivo nos impede de uma classificação precisa. Além disso, a presença de mixed reported speech, com ambas as estruturas, tbém torna a escolha UD (de tratar de forma diferenciada reported speech) arbitrária e pouco sistemática. (No fundo, parece que a escolha por reported speech parataxis é pela pratcidiade, pois formalmente há o elemento vírgula)
 
 ***
