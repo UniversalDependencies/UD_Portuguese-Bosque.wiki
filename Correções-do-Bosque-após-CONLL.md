@@ -19,3 +19,6 @@ então token A terá relação **obj** (e não obl)
 
 > Pelechian -- Sim, e gosto.
 
+*********
+Buscar por "Mundial" (com maiúscula) no Turku.  Erros nessas frases, porque "Mundial" está como ADJ - com a regra <n>, virará PROPN, mas em vários casos a mudança traz impactos nas dependências.
+
