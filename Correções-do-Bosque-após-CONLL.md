@@ -19,6 +19,8 @@ Dica: começar no Turku buscando por DET + VERBO
 
 Também para buscar casos errados: no Turku: NOUN&VerbForm
 
+Aqui estão listados id de potenciais frases erradas. Cf o issue : https://github.com/own-pt/bosque-UD/issues/208#issuecomment-349789184
+
 ******
 3. Buscar os casos de frases que começam com "Sim, " e "Não, ". Essas palavras deverão ser [discourse](https://github.com/own-pt/bosque-UD/wiki/Elementos-discursivos/), e apontar para root. 
 
