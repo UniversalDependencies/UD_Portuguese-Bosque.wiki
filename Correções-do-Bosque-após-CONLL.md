@@ -17,6 +17,9 @@ então token A terá relação **obj** (e não obl)
 Buscar pelos casos de `<n>.*PCP` e corrigir manualmente: são casos variados, que envolvem N, ADJ e elipse...
 Dica: começar no Turku buscando por DET + VERBO
 
+Também para buscar casos errados: no Turku: NOUN&VerbForm
+
+******
 3. Buscar os casos de frases que começam com "Sim, " e "Não, ". Essas palavras deverão ser [discourse](https://github.com/own-pt/bosque-UD/wiki/Elementos-discursivos/), e apontar para root. 
 
 > Pelechian -- Sim, e gosto.
