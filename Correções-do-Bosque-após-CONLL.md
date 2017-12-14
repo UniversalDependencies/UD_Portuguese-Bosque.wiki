@@ -14,7 +14,7 @@ Se o token A
 então token A terá relação **obj** (e não obl)
 
 ***
-Buscar pelos casos de `<n>.*PCP` e corrigir manualmente: são casos variados, que envolvem N, ADJ e elipse...
+3. Buscar pelos casos de `<n>.*PCP` e corrigir manualmente: são casos variados, que envolvem N, ADJ e elipse...
 Dica: começar no Turku buscando por DET + VERBO
 
 Também para buscar casos errados: no Turku: NOUN&VerbForm
@@ -22,10 +22,10 @@ Também para buscar casos errados: no Turku: NOUN&VerbForm
 Aqui estão listados id de potenciais frases erradas. Cf o issue : https://github.com/own-pt/bosque-UD/issues/208#issuecomment-349789184
 
 ******
-3. Buscar os casos de frases que começam com "Sim, " e "Não, ". Essas palavras deverão ser [discourse](https://github.com/own-pt/bosque-UD/wiki/Elementos-discursivos/), e apontar para root. 
+4. Buscar os casos de frases que começam com "Sim, " e "Não, ". Essas palavras deverão ser [discourse](https://github.com/own-pt/bosque-UD/wiki/Elementos-discursivos/), e apontar para root. 
 
 > Pelechian -- Sim, e gosto.
 
 *********
-Buscar por "Mundial" (com maiúscula) no Turku.  Erros nessas frases, porque "Mundial" está como ADJ - com a regra <n>, virará PROPN, mas em vários casos a mudança traz impactos nas dependências.
+5. Buscar por "Mundial" (com maiúscula) no Turku.  Erros nessas frases, porque "Mundial" está como ADJ - com a regra <n>, virará PROPN, mas em vários casos a mudança traz impactos nas dependências.
 
