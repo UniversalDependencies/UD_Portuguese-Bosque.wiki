@@ -64,8 +64,11 @@ A conversão das etiquetas já foi feita – Issues 133 a 136 – e está parcia
 
 Mas na análise do Bosque/Palavras, sobretudo quanto ao que seriam verbos pronominais, pode ser melhorada  – o que significa que o campo MISC não está sistematicamente sendo utilizado: _arrepender-se_ em (v. pronominal em "_não se arrependeram_") e _aprofundar-se_ (indet amplo em "_a crise no MG aprofundou-se_") são tratados da mesma forma, quando não deveriam.
 
+## NOVO 
+Para rever no Bosque-UD: **ao invés de usar o campo MISC**, utilizar simplesmente `expl:indet` para os casos de _indeterminado amplo_
+
 ## Para corrigir: 
-Encontrar os –se que estão como OBJ e deixá-los como EXPL, utilizando MISC=SUBJ INDEF nos casos de indeterminado amplo.
+Encontrar os –se que estão como `obj` e deixá-los como `expl` ou `expl:indet`
 
 
 
