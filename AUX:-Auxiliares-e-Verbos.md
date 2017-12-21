@@ -9,3 +9,7 @@ No Bosque-UD, optamos por **considerar como AUX os auxiliares aspectuais, mas n�
 
 * Para evitar distúrbios, **vamos_AUX distribuir_VERB** (= _distribuiremos_) a as TVs uma fita para mostrar a a população o que **viemos_AUX fazer_VERB** (= _faremos_) aqui.
 
+Casos de **cópula** são anotados como AUX:
+
+`sentence id:CF853-8 - «MacMillan Dictionary for Children» **é_AUX** um dicionário de inglês em CD-ROM.`
+
