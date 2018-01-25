@@ -4,3 +4,5 @@ A solução que deram, obter equilíbrio entre figuração e abstração em que 
 
 (#<TOKEN pectiva/NOUN #23-_-_> #<TOKEN pectiva/ADJ #23-amod-21>)
 
+
+>> "pers -- pectiva" como um token só mas mesma grafia (tipo cachorro-quente)
