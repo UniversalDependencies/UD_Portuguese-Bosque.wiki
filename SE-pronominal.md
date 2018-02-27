@@ -58,6 +58,7 @@ O inconveniente desta análise é que, em português, ela iguala os casos de ind
 > The expletive relation is also used for reflexive pronouns (see the feature Reflex) attached to inherently reflexive verbs, i.e. verbs that cannot occur without the reflexive pronoun and thus the pronoun does not play the role of a normal object (otherwise it would be possible to substitute it with an irreflexive pronoun or other nominal).
 
 Para o alinhamento com UD, propomos a utilização da relação EXPL associada ao preenchimento do campo MISC, com MISC=SUBJ INDEF nos casos de indeterminado amplo (o que já começamos a fazer, como indicado em http://aclweb.org/anthology/W17-6523 )
+**ATUALIZAÇÃO**: ao invés do campo MISC, especificamos a relação `expl`, usando `expl:impers`.
 
 ## Alinhamento com a anotação do BOSQUE-UD
 A conversão das etiquetas já foi feita – Issues 133 a 136 – e está parcialmente explicada em Rademaker et al, 2017.
@@ -65,7 +66,7 @@ A conversão das etiquetas já foi feita – Issues 133 a 136 – e está parcia
 Mas na análise do Bosque/Palavras, sobretudo quanto ao que seriam verbos pronominais, pode ser melhorada  – o que significa que o campo MISC não está sistematicamente sendo utilizado: _arrepender-se_ em (v. pronominal em "_não se arrependeram_") e _aprofundar-se_ (indet amplo em "_a crise no MG aprofundou-se_") são tratados da mesma forma, quando não deveriam.
 
 ## NOVO 
-Para rever no Bosque-UD: **ao invés de usar o campo MISC**, utilizar simplesmente `expl:indet` para os casos de _indeterminado amplo_
+Para rever no Bosque-UD: **ao invés de usar o campo MISC**, utilizar simplesmente `expl:impers` para os casos de _indeterminado amplo_
 
 ## Para corrigir: 
 Encontrar os –se que estão como `obj` e deixá-los como `expl` ou `expl:indet`
