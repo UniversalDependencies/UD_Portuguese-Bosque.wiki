@@ -8,25 +8,6 @@
 * Solução: "pers -- pectiva" como um token só mas mesma grafia (tipo cachorro-quente)
 
 
-***
-
-### horários
-
-Pensamos que os horários contém erro de tokenização (como nas frases: CF877-3, CP988-3) e que deveriam estar separados em *21*, *H*, *50*; *21*, *H*, *45*, pois usaríamos as tags de NUM para os números, e segundo a instrução achada em [na guideline de SYM no UD](//universaldependencies.org/u/pos/all.html#al-u-pos/SYM) usaríamos a tag NOUN para *H*. 
-
-Entretanto, isso ainda não está resolvido (ainda estamos procurando mais casos similares no golden do inglês e [nos issues do UD aqui no github](//github.com/UniversalDependencies/docs/issues))
-
-> sentence id:CF877-3
-> O acidente foi a as *21H50*, perto de a Ponte Cruzeiro de o Sul (zona norte).
-> (#<TOKEN 21h50/NUM #6-_-_> #<TOKEN 21h50/NOUN #6-obl-3>)
-
-> sentence id:CP988-3
-> Em o Paço de os Duques de Bragança, a as *21H45*.
-> (#<TOKEN 21h45/NUM #12-_-_> #<TOKEN 21h45/NOUN #12-conj-3>)
-
-
-***
-
 ### unidades de medida 
 
 Na frase id:CP996-3 também há um erro de tokenização, pois *500* deveria estar separado de *cc*, para serem marcados respectivamente com NUM e NOUN. *cc* significa cilindradas, uma especificação do GP de motociclismo [(referência nas guidelines do UD)](//universaldependencies.org/u/pos/all.html#al-u-pos/SYM)
