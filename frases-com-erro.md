@@ -56,3 +56,9 @@ Erros de tokenização em que a preposição e o artigo não foram segmentados:
 > *NO* que se refere a resultados correntes, as estimativas apontavam para um valor negativo de 2,6 milhões de contos, mas que em a realidade ultrapassou os seis milhões.
 > (#<TOKEN No/PROPN #1-_-_> #<TOKEN No/ADP #1-case-2>)
 
+ERROS VARIADOS
+
+cf. nsubj:pass / "Tudo o que" em  CF27-5
+
+ 
+
