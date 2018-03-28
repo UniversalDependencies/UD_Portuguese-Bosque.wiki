@@ -18,6 +18,8 @@ Problema: temos uma subordinação, mas a oração/elemento principal é a oraç
 
 CP118-2; CP414-11; CP736-10 (lista não exaustiva)
 
+CF361-5 (por exmeplo)
+
 ===
 
 A VERIFICAR: Podemos utilizar _discourse_ em conjunções (e outros elementos?) que estabelecem relações com outras orações?:
