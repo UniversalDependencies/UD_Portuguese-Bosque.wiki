@@ -12,7 +12,13 @@ In a sentence starting with a feedback word such as yes or no and continuing wit
 
 
 ***
+## Casos de frases que começam com "A não ser que"
 
+Problema: temos uma subordinação, mas a oração/elemento principal é a oração anterior.
+
+CP118-2; CP414-11; CP736-10 (lista não exaustiva)
+
+===
 
 A VERIFICAR: Podemos utilizar _discourse_ em conjunções (e outros elementos?) que estabelecem relações com outras orações?:
 
