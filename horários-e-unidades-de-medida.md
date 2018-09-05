@@ -1,5 +1,7 @@
 ** DISCUSSAO PROVISORIA, TEXTO EM CONSTRUCAO **
 
+Decidido: indicação de horário será anotada como NOUN (se for considerado um único token - 20hs) ou NUM NON (quando 2 tokens 20 hs; relação de nummod)
+
 ### horários
 
 A marcacao de hora náo é consensual em UD, como vem sido discutido nas seguintes issues:
