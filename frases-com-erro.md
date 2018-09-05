@@ -60,5 +60,21 @@ ERROS VARIADOS
 
 cf. nsubj:pass / "Tudo o que" em  CF27-5
 
- 
+***
+
+### títulos & subtítulos da reportagem
+
+Devem ficar como [dep](http://universaldependencies.org/u/dep/dep.html) as frases que tem o título junto como parte da matéria, alguns estão como parataxis. 
+
+
+> text = ANGOLA, UMA TRAGÉDIA ESQUECIDA -- O fotógrafo André Penner expõe 29 fotos coloridas que retratam o cotidiano da guerra civil em Angola.
+
+> source = CETENFolha n=983 cad=Ilustrada sec=nd sem=94b
+
+> sent_id = CF983-1
+
+
+Como está:  parataxis(expõe,ANGOLA)
+
+Como deve ser: dep(expõe,ANGOLA)
 
