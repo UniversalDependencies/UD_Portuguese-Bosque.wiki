@@ -60,13 +60,11 @@ No caso abaixo vemos uma sequência de `nmod`: _imprensa_ é `nmod` de _assessor
 
 > É uma tendência, dizia o **lojista** **Nivaldo** Silva Costenaro, 34, cabeludo baterista de uma banda de blues.
 
-
 Sequências de `nmod:appos` são tratadas [assim como as sequências de `appos` já discutidas](https://github.com/UniversalDependencies/UD_Portuguese-Bosque/wiki/appos-parataxis-nmod-advcl/_edit#aten%C3%A7%C3%A3o), relacionadas por meio de `conj`. Exemplificando:
 
 >Os **franceses** «**Le Monde**» e «Le Figaro» e o **alemão** «**Frankfurter Allgemeine**» recusaram o anúncio.
 
 _Le_Monde_ é `nmod:appos` de _franceses_, _Le_Figaro_ está ligado a ele por meio de `conj`. _Frankfurter_Allgemeine_ é `nmod:appos` de _alemão_.
-
 
 ### `nmod:parataxis`
 
@@ -75,7 +73,9 @@ _Le_Monde_ é `nmod:appos` de _franceses_, _Le_Figaro_ está ligado a ele por me
 
 > Washington (CNN)
 
-> Belo Horizonte (MG)
+> Quadrinhistas do Brasil inteiro se reúnem entre sexta-feira e domingo em **Araxá** (**MG**).
+
+# text = EUA lançam nave à Lua após 21 anos, **Carlos** Eduardo Lins Da Silva (**Washington**)
 
 # `parataxis`
 
