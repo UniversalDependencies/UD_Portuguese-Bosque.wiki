@@ -119,14 +119,19 @@ _ou_seja_ é `cc` de _financiavam_.
 
 Entretanto, reformulações que se dão **sem conectivo** deverão ser anotadas como `parataxis`, [como nos primeiros exemplos](#parataxis).
 
-
-
 ### reported speech: `parataxis:ccomp`
 
 * casos de reported speech
 
+> «O Charade vai **concorrer** na faixa do Suzuki Swift e do Twingo, da Renault», **afirma** Caparelli.
+
+> «É uma **coisa** do Primeiro Mundo», **afirmou** o levantador Maurício (leia matéria ao lado).
+
+> Mas **existem** indústrias que estão sendo procuradas pelos lojistas para postergar as entregas», **conta** Eduardo Costa, diretor da Abravest, que reúne a indústria de vestuário.
+
+> Países produtores e consumidores de café **entraram** em um tipo de pré-pacto internacional que não intervenha nos preços do produto, **afirmou** o porta-voz da Organização Internacional do Café (OIC).
+
 ### `parataxis:discourse`
 
-## `advcl`
-
-* oração subordinada adverbial
+* usado para relações de interjeição
+* _tag questions_ (e.g.: né?)
