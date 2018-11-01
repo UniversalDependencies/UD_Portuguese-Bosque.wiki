@@ -26,7 +26,7 @@ Quando há uma sequência de aposto, como no exemplo a seguir, apenas o núcleo 
 
 Ou seja: _captador_ deve ser marcado como `appos` de _partes_, e _cabo_, _suportes_, _tubo_, _malha_ e _conector_ como `conj` de _captador_.
 
-No caso abaixo, _Fundação [Instituto Brasileiro de Geografia e Estatística]_ é apenas aposto de _IBGE_ pois referem-se a mesma entidade. Para casos de mesma estrutura em que as unidades relacionadas não tem o mesmo referente, ver [nmod:parataxis](https://github.com/UniversalDependencies/UD_Portuguese-Bosque/wiki/appos-parataxis-nmod-advcl#nmodparataxis).
+No caso abaixo, _Fundação [Instituto Brasileiro de Geografia e Estatística]_ é apenas aposto de _IBGE_ pois referem-se a mesma entidade. Para casos de mesma estrutura em que as unidades relacionadas não tem o mesmo referente, ver [`nmod:parataxis`](https://github.com/UniversalDependencies/UD_Portuguese-Bosque/wiki/appos-parataxis-nmod-advcl#nmodparataxis).
 
 > A primeira previsão do **IBGE** (**Fundação** Instituto Brasileiro de Geografia e Estatística) indica queda de 0,62% na área plantada nesta safra em relação a anterior.
 
