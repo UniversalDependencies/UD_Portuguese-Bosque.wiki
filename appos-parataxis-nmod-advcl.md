@@ -4,19 +4,31 @@
 
 > Na época, o então **ministro** da Fazenda, **Fernando** Henrique Cardoso, fez um pronunciamento em cadeia nacional para anunciar a intenção do governo de destinar o FSE a investimentos sociais.
 
-> O **presidente** da Cooper, **Benedito** Vieira Pereira, 49, afirmou que pretendia distribuir leite C nos postos de venda hoje.
-
 > **Tudo** no homem passeia, o **corpo**, a alma, os olhos e a imaginação.
 
 > **Anna**, my best **friend**, was here last night.
 
 > An unsual **present** was given to him for his birthday, a **book** on ethics.
 
-> Mas existem indústrias que estão sendo procuradas pelos lojistas para postergar as entregas, conta **Eduardo** Costa, **diretor** da Abravest, que reúne a indústria de vestuário.
+> Diniz começou sua carreira automobilística em 1989, no **Brasileiro** de Fórmula Ford, **campeonato** em que obteve a sexta posição na classificação final.
+
+> Não falei nada, mas visualizei a Sra. Oke, sentada no **salão** amarelo, o mesmo **salão** onde nenhum Oke de Okehurst exceto ela ousava permanecer sozinho [...].
+
+> Em todo o shopping, que está decorado com lanternas, leques e até um portal japonês, há exposições de **iquebana** (**arranjos** florais), bonecas, cerâmicas, armaduras, máscaras, quimonos e espadas.
+
+> Para atender à política desejada pelo governador eleito, Barelli vai comandar uma revisão da antiga **pasta** (**Secretaria** das Relações do Trabalho).
+
+### Atenção:
+
+Quando há uma sequência de aposto, como no exemplo a seguir, apenas o núcleo do primeiro termo está associado com a head do aposto e os demais se ligam a ele pela tag `conj`. 
+
+> Segundo Milton Julio Zanluqui, da Paraklin Pára-raios, entre os tipos mais comuns (veja exemplos ao lado) estão o sistema de **gaiola** (**Gaiola** de Faraday), composto de seis **partes** principais: **captador** do tipo terminal aéreo, _cabo_ de cobre, _suportes_ isoladores, _tubo_ de proteção, _malha_ de aterramento e _conector_ de medição.
+
+Ou seja: _captador_ deve ser marcado como `appos` de _partes_, e _cabo_, _suportes_, _tubo_, _malha_ e _conector_ como `conj` de _captador_.
+
+No caso abaixo, _Fundação [Instituto Brasileiro de Geografia e Estatística]_ é apenas aposto de _IBGE_ pois referem-se a mesma entidade. Para casos de mesma estrutura em que as unidades relacionadas não tem o mesmo referente, ver [nmod:parataxis](https://github.com/UniversalDependencies/UD_Portuguese-Bosque/wiki/appos-parataxis-nmod-advcl#nmodparataxis).
 
 > A primeira previsão do **IBGE** (**Fundação** Instituto Brasileiro de Geografia e Estatística) indica queda de 0,62% na área plantada nesta safra em relação a anterior.
-
-**Atenção:** No caso acima, _Fundação [Instituto Brasileiro de Geografia e Estatística]_ é apenas aposto de _IBGE_ pois referem-se a mesma entidade. Para casos de mesma estrutura em que as unidades relacionadas não tem o mesmo referente, ver [nmod:parataxis](https://github.com/UniversalDependencies/UD_Portuguese-Bosque/wiki/appos-parataxis-nmod-advcl#nmodparataxis).
 
 A tag `appos` também deve ser usada para ligar unidades que correspondem ao mesmo horário em situações que indicam fuso-horários diferentes visto que, afinal, tem o mesmo correferente espaço-temporal: 
 
