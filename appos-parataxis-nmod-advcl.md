@@ -37,6 +37,18 @@ A tag `appos` também deve ser usada para ligar unidades que correspondem ao mes
 
 # `nmod`
 
+> O **modelo** Lx 810, da **Epson**, é vendido em Miami por US$ 178.
+
+> Para o terceiro réu, Alexandre Cardoso, 21, o «Topeira», o juiz determinou uma **pena** de 20 **anos**.
+
+> Pocock, que publicou os resultados no último **número** da **revista** «British Medical Journal»
+
+
+No caso abaixo vemos uma sequência de `nmod`: _imprensa_ é `nmod` de _assessor_, _Ministério_ de _imprensa_, _Fazenda_ de _ Ministério_, 
+
+> O **assessor** de **imprensa** do **Ministério** da **Fazenda**
+
+
 ### `nmod:appos`
 
 * aposto especificativo/denominativo
@@ -47,6 +59,13 @@ A tag `appos` também deve ser usada para ligar unidades que correspondem ao mes
 > Além disso, a co-produção com o **canal** francês **TCF1** para a realização de mais 30 episódios continua sendo negociada.
 
 > É uma tendência, dizia o **lojista** **Nivaldo** Silva Costenaro, 34, cabeludo baterista de uma banda de blues.
+
+
+Sequências de `nmod:appos` são tratadas [assim como as sequências de `appos` já discutidas](https://github.com/UniversalDependencies/UD_Portuguese-Bosque/wiki/appos-parataxis-nmod-advcl/_edit#aten%C3%A7%C3%A3o), relacionadas por meio de `conj`. Exemplificando:
+
+>Os **franceses** «**Le Monde**» e «Le Figaro» e o **alemão** «**Frankfurter Allgemeine**» recusaram o anúncio.
+
+_Le_Monde_ é `nmod:appos` de _franceses_, _Le_Figaro_ está ligado a ele por meio de `conj`. _Frankfurter_Allgemeine_ é `nmod:appos` de _alemão_.
 
 
 ### `nmod:parataxis`
