@@ -110,8 +110,16 @@ Novamente, _Folha_ é `root` e _Quais_ é a sua `parataxis`.
 > **Folha** -- **Quais** são as implicações que o encerramento da revisão traz para a economia?
 
 ### `parataxis` x `cc`
-* casos de **reformulação** com estruturas do tipo _isto é, ou seja, quer dizer, aliás_ etc deverão ser anotados como `cc`
-* entretanto, reformulações formuladas **sem conectivo** deverão ser anotadas como `parataxis`
+
+Casos de **reformulação** com estruturas do tipo _isto é, ou seja, quer dizer, aliás_ etc deverão ser anotados como `cc`:
+
+> Quebraram aquelas que estavam «descasadas», **ou seja**, que financiavam no mercado interbancário de um dia (CDI) os empréstimos e carteiras de títulos estaduais e municipais com prazos longos.
+
+_ou_seja_ é `cc` de _financiavam_.
+
+Entretanto, reformulações que se dão **sem conectivo** deverão ser anotadas como `parataxis`, [como nos primeiros exemplos](#parataxis).
+
+
 
 ### reported speech: `parataxis:ccomp`
 
