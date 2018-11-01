@@ -2,17 +2,19 @@
 
 * usado em casos de núcleos correferentes 
 
-> **Tudo** no homem passeia, o **corpo**, a alma, os olhos e a imaginação.
+> Na época, o então **ministro** da Fazenda, **Fernando** Henrique Cardoso, fez um pronunciamento em cadeia nacional para anunciar a intenção do governo de destinar o FSE a investimentos sociais.
 
-> **Tudo** o fazia lembrar-se dela: a **manhã**, os pássaros, o mar, o azul do céu, as flores, os campos, os jardins...
+> O **presidente** da Cooper, **Benedito** Vieira Pereira, 49, afirmou que pretendia distribuir leite C nos postos de venda hoje.
+
+> **Tudo** no homem passeia, o **corpo**, a alma, os olhos e a imaginação.
 
 > **Anna**, my best **friend**, was here last night.
 
-> **Paul** Jones, the distinguished art **critic**, died in his sleep last night.
-
 > An unsual **present** was given to him for his birthday, a **book** on ethics.
 
+> Mas existem indústrias que estão sendo procuradas pelos lojistas para postergar as entregas, conta **Eduardo** Costa, **diretor** da Abravest, que reúne a indústria de vestuário.
 
+> A primeira previsão do **IBGE** (**Fundação** Instituto Brasileiro de Geografia e Estatística) indica queda de 0,62% na área plantada nesta safra em relação a anterior.
 
 # `nmod`
 
@@ -22,6 +24,11 @@
 > Cidade de Lisboa
 
 > _vereadora_ Marielle Franco
+
+> Além disso, a co-produção com o **canal** francês **TCF1** para a realização de mais 30 episódios continua sendo negociada.
+
+> É uma tendência, dizia o **lojista** **Nivaldo** Silva Costenaro, 34, cabeludo baterista de uma banda de blues.
+
 
 ### `nmod:parataxis`
 
