@@ -133,5 +133,5 @@ Entretanto, reformulações que se dão **sem conectivo** deverão ser anotadas 
 
 ### `parataxis:discourse`
 
-* usado para relações de interjeição
-* _tag questions_ (e.g.: né?)
+* usado para orações de interjeição (e.g.: "_bravo!_") 
+* _tag questions_ (e.g.: "_né?_")
