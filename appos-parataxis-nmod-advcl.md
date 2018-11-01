@@ -75,7 +75,7 @@ _Le_Monde_ é `nmod:appos` de _franceses_, _Le_Figaro_ está ligado a ele por me
 
 > Quadrinhistas do Brasil inteiro se reúnem entre sexta-feira e domingo em **Araxá** (**MG**).
 
-# text = EUA lançam nave à Lua após 21 anos, **Carlos** Eduardo Lins Da Silva (**Washington**)
+> EUA lançam nave à Lua após 21 anos, **Carlos** Eduardo Lins Da Silva (**Washington**)
 
 # `parataxis`
 
