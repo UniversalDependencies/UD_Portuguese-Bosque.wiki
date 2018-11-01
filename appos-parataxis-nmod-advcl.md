@@ -2,6 +2,18 @@
 
 * usado em casos de núcleos correferentes 
 
+> **Tudo** no homem passeia, o **corpo**, a alma, os olhos e a imaginação.
+
+> **Tudo** o fazia lembrar-se dela: a **manhã**, os pássaros, o mar, o azul do céu, as flores, os campos, os jardins...
+
+> **Anna**, my best **friend**, was here last night.
+
+> **Paul** Jones, the distinguished art **critic**, died in his sleep last night.
+
+> An unsual **present** was given to him for his birthday, a **book** on ethics.
+
+
+
 # `nmod`
 
 ### `nmod:appos`
