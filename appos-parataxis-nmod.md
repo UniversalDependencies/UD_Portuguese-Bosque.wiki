@@ -1,6 +1,8 @@
 # `appos`
 
-* usado em casos de núcleos correferentes 
+* usada entre dois itens de categoria nominal -- o segundo item da relação serve para definir, modificar, nomear ou descrever o primeiro.
+
+* os dois itens da relação tem núcleos correferentes -- ou seja, o mesmo significado.  
 
 > Na época, o então **ministro** da Fazenda, **Fernando** Henrique Cardoso, fez um pronunciamento em cadeia nacional para anunciar a intenção do governo de destinar o FSE a investimentos sociais.
 
