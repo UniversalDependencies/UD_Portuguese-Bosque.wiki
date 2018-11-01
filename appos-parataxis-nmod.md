@@ -82,17 +82,35 @@ _Le_Monde_ é `nmod:appos` de _franceses_, _Le_Figaro_ está ligado a ele por me
 * núcleos que não são correferentes
 * vínculo semântico entre as unidades relacionadas não explicitado (_vínculo semântico frouxo_)
 
-> **JFK** -- A PERGUNTA QUE NÃO QUER CALAR **Telecine**, **20h30**.
+> Fácil **subir** nos palanques, **defendendo** que é necessário «mudar tudo o que está aí».
 
-No caso acima, _JFK_ é a `root`, _Telecine_ é `parataxis` de _JFK_, e _20h30_ é `parataxis` de _Telecine_.
+> A verdade **ofende** «somos uns **boçais**».
 
-Idades expressas como apenas um número entre vírgulas devem ser anotadas como `parataxis`:
+> A rebeldia é um **ato** pessoal; a revolução é uma **manifestação** coletiva.
+
+
+Idades expressas como apenas um número entre vírgulas também devem ser anotadas como `parataxis`:
 
 > O delegado Celso Antonio Borlina, **38**, disse que Rúbio confessou o crime.
 
+### frases divididas por travessão
 
-### `parataxis` x `cconj`
-* casos de **reformulação** com estruturas do tipo _isto é, ou seja, quer dizer, aliás_ etc deverão ser anotados como `cconj`
+A unidade antecedente ao travessão deve ser anotada como `root`, ligada com uma `parataxis` posterior. 
+
+No caso abaixo, _JFK_ é a `root`, _Telecine_ é `parataxis` de _JFK_, e _20h30_ é `parataxis` de _Telecine_.
+
+> **JFK** -- A PERGUNTA QUE NÃO QUER CALAR **Telecine**, **20h30**.
+
+_Uruguai_ é a `root` e _Sérgio_ se relaciona a ela por meio de `parataxis`.
+
+> **Uruguai** -- **Sérgio** Abreu (ministro das Relações Exteriores)
+
+Novamente, _Folha_ é `root` e _Quais_ é a sua `parataxis`.
+
+> **Folha** -- **Quais** são as implicações que o encerramento da revisão traz para a economia?
+
+### `parataxis` x `cc`
+* casos de **reformulação** com estruturas do tipo _isto é, ou seja, quer dizer, aliás_ etc deverão ser anotados como `cc`
 * entretanto, reformulações formuladas **sem conectivo** deverão ser anotadas como `parataxis`
 
 ### reported speech: `parataxis:ccomp`
