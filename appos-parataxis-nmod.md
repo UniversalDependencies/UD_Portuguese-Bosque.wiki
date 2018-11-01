@@ -82,6 +82,15 @@ _Le_Monde_ é `nmod:appos` de _franceses_, _Le_Figaro_ está ligado a ele por me
 * núcleos que não são correferentes
 * vínculo semântico entre as unidades relacionadas não explicitado (_vínculo semântico frouxo_)
 
+> **JFK** -- A PERGUNTA QUE NÃO QUER CALAR **Telecine**, **20h30**.
+
+No caso acima, _JFK_ é a `root`, _Telecine_ é `parataxis` de _JFK_, e _20h30_ é `parataxis` de _Telecine_.
+
+Idades expressas como apenas um número entre vírgulas devem ser anotadas como `parataxis`:
+
+> O delegado Celso Antonio Borlina, **38**, disse que Rúbio confessou o crime.
+
+
 ### `parataxis` x `cconj`
 * casos de **reformulação** com estruturas do tipo _isto é, ou seja, quer dizer, aliás_ etc deverão ser anotados como `cconj`
 * entretanto, reformulações formuladas **sem conectivo** deverão ser anotadas como `parataxis`
