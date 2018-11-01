@@ -16,6 +16,13 @@
 
 > A primeira previsão do **IBGE** (**Fundação** Instituto Brasileiro de Geografia e Estatística) indica queda de 0,62% na área plantada nesta safra em relação a anterior.
 
+**Atenção:** No caso acima, _Fundação [Instituto Brasileiro de Geografia e Estatística]_ é apenas aposto de _IBGE_ pois referem-se a mesma entidade. Para casos de mesma estrutura em que as unidades relacionadas não tem o mesmo referente, ver [nmod:parataxis](https://github.com/UniversalDependencies/UD_Portuguese-Bosque/wiki/appos-parataxis-nmod-advcl#nmodparataxis).
+
+A tag `appos` também deve ser usada para ligar unidades que correspondem ao mesmo horário em situações que indicam fuso-horários diferentes visto que, afinal, tem o mesmo correferente espaço-temporal: 
+
+> O lançamento ocorreu ontem na base aérea de Vanderberg, na Califórnia, costa oeste do país, às **8h30** locais (**14h30** em Brasília).
+
+
 # `nmod`
 
 ### `nmod:appos`
