@@ -84,8 +84,6 @@ _Le_Monde_ é `nmod:appos` de _franceses_, _Le_Figaro_ está ligado a ele por me
 * núcleos que não são correferentes
 * vínculo semântico entre as unidades relacionadas não explicitado (_vínculo semântico frouxo_)
 
-> Fácil **subir** nos palanques, **defendendo** que é necessário «mudar tudo o que está aí».
-
 > A verdade **ofende** «somos uns **boçais**».
 
 > A rebeldia é um **ato** pessoal; a revolução é uma **manifestação** coletiva.
