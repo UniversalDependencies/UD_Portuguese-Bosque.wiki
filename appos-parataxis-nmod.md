@@ -79,6 +79,10 @@ _Le_Monde_ é `nmod:appos` de _franceses_, _Le_Figaro_ está ligado a ele por me
 
 > EUA lançam nave à Lua após 21 anos, **Carlos** Eduardo Lins Da Silva (**Washington**)
 
+Idades expressas como apenas um número entre vírgulas também devem ser anotadas como `nmod:parataxis`:
+
+> O delegado Celso Antonio Borlina, **38**, disse que Rúbio confessou o crime.
+
 # `parataxis`
 
 * núcleos que não são correferentes
@@ -88,10 +92,6 @@ _Le_Monde_ é `nmod:appos` de _franceses_, _Le_Figaro_ está ligado a ele por me
 
 > A rebeldia é um **ato** pessoal; a revolução é uma **manifestação** coletiva.
 
-
-Idades expressas como apenas um número entre vírgulas também devem ser anotadas como `parataxis`:
-
-> O delegado Celso Antonio Borlina, **38**, disse que Rúbio confessou o crime.
 
 ### frases divididas por travessão
 
@@ -119,7 +119,7 @@ _ou_seja_ é `cc` de _financiavam_.
 
 Entretanto, reformulações que se dão **sem conectivo** deverão ser anotadas como `parataxis`, [como nos primeiros exemplos](#parataxis).
 
-### reported speech: `parataxis:ccomp`
+### reported speech: `ccomp:parataxis`
 
 * casos de reported speech
 
@@ -131,7 +131,6 @@ Entretanto, reformulações que se dão **sem conectivo** deverão ser anotadas 
 
 > Países produtores e consumidores de café **entraram** em um tipo de pré-pacto internacional que não intervenha nos preços do produto, **afirmou** o porta-voz da Organização Internacional do Café (OIC).
 
-### `parataxis:discourse`
+### `discourse:parataxis`
 
-* usado para orações de interjeição (e.g.: "_bravo!_") 
-* _tag questions_ (e.g.: "_né?_")
+* _tag questions_ (e.g.: "_não é?_"; "_não acha?_")
