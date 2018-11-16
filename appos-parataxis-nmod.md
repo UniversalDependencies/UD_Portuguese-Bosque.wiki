@@ -73,7 +73,7 @@ _Le_Monde_ é `nmod:appos` de _franceses_, _Le_Figaro_ está ligado a ele por me
 
 > EUA lançam nave à Lua após 21 anos, **Carlos** Eduardo Lins Da Silva (**Washington**)
 
-Idades expressas como apenas um número entre vírgulas também devem ser anotadas como `nmod:parataxis`:
+* Idades expressas como apenas um número entre vírgulas também devem ser anotadas como `nmod:parataxis`:
 
 > O delegado Celso Antonio Borlina, **38**, disse que Rúbio confessou o crime.
 
@@ -115,7 +115,9 @@ Abaixo, _P_ e _Folha_ são `root` e _Quais_ e _compreendem_ estão em relação 
 
 > 3.«O Charade vai **concorrer** na faixa do Suzuki Swift e do Twingo, da Renault», **afirma** Caparelli.
 
-> 4. «É uma **coisa** do Primeiro Mundo», **afirmou** o levantador Maurício (leia matéria ao lado).
+> 4. «É uma **coisa** do Primeiro Mundo», **afirmou** o levantador Maurício (**leia** matéria ao lado).
+
+Em (4), acima, **coisa** tem relação de ccomp:parataxis com **afirmou**, e **leia** tem relação de _parataxis_ com **afirmou**.
 
 > 6. He **says** you **like** to swuim. (exemplo de _ccomp_;a ausência de conjunção não é o que distingue a parataxis, mas o vículo frouxo)
 
