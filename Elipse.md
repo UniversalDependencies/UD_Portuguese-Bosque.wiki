@@ -20,8 +20,6 @@ Nesse caso, o elemento visível assume a função que seria do elemento elíptic
 1. She saw three monkeys and he **saw two** --> two depende (é filho de) saw: relação: obj
 
 
-===
-
 ### Para pensar
 
 As relações UD pretendem veicular alguma semântica. No entanto, a relação "orphan" é uma relação pouco informativa: indica apenas a ausência de alguma coisa, mas nao indica a natureza da relação entre os termos presentes. Por que não especificar a relação, como nos casos de passiva, em que temos nsubj:pass? Teríamos então xxx:orphan, sempre que a identificação da relação fosse possível. Teríamos, então:
