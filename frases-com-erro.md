@@ -1,3 +1,17 @@
+### Incluir a Feature de Possessivo
+ 
+**Meu **compromisso
+
+`Meu	meu	DET	<poss>|DET|M|S|@>N	Gender=Masc|Number=Sing|PronType=Prs`
+
+deve ser
+
+`Meu	meu	DET	<poss>|DET|M|S|@>N	Gender=Masc|Number=Sing|**Poss=Yes|PronType=Prs**`
+
+
+***
+
+
 > sentence id:CF863-2
 
 > A solução que deram, obter equilíbrio entre figuração e abstração em que a profundidade não é nem clássica (pers -- *PECTIVA*) nem modernista (planificada), mas sugerida por jogos cromáticos semilivres a as vezes livres demais, como você vai ver.
