@@ -4,6 +4,7 @@
 **Importante:** Uma proposta de documentação inicial deste projeto encontra-se em [proposta.pdf](https://github.com/UniversalDependencies/UD_Portuguese-Bosque/blob/workbench/reports/puc-documentation-proposal.pdf). Este PDF deve ser considerado como fonte mais atual de informação do que se encontra neste wiki. A documentação completa será consolidada em https://universaldependencies.org/pt/index.html.
 
 
+## Comments
 
 The secret to understanding the design and current success of UD is to realize that the design is a very subtle compromise between approximately 6 things:
 
