@@ -1,9 +1,8 @@
 # Documentação UD Português
 
-observações linguísticas sobre a anotação UD 2.0 do Bosque
 
+**Importante:** Uma proposta de documentação inicial deste projeto encontra-se em [proposta.pdf](https://github.com/UniversalDependencies/UD_Portuguese-Bosque/blob/workbench/reports/puc-documentation-proposal.pdf). Este PDF deve ser considerado como fonte mais atual de informação do que se encontra neste wiki. A documentação completa será consolidada em https://universaldependencies.org/pt/index.html.
 
-***
 
 
 The secret to understanding the design and current success of UD is to realize that the design is a very subtle compromise between approximately 6 things:
@@ -18,4 +17,3 @@ The secret to understanding the design and current success of UD is to realize t
 
 It’s easy to come up with a proposal that improves UD on one of these dimensions. The interesting and difficult part is to **improve UD while remaining sensitive to all these dimensions**.
 
-***
